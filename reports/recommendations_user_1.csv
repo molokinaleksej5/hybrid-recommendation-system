@@ -1,0 +1,11 @@
+rank,user_id,item_id,title,category,score,cf_score,content_score,interest_score,graph_score,explanation
+1,1,116,Материал 116: media,media,0.85929,1.0,0.67829,0.7799,0.97315,"совпадение с интересами: content cinema, streaming content, media, content, cinema, streaming"
+2,1,11,Материал 11: media,media,0.79693,0.65547,0.91096,0.81489,0.95388,"совпадение с интересами: cinema music, content cinema, media, content, cinema, music"
+3,1,126,Материал 126: media,media,0.77878,0.69179,0.75436,0.88279,0.90986,"совпадение с интересами: content video, video streaming, media, content, streaming, video"
+4,1,61,Материал 61: media,media,0.74647,0.71274,0.71418,0.96641,0.5044,"совпадение с интересами: video cinema, content video, media, content, cinema, video"
+5,1,57,Материал 57: media,media,0.74612,0.61519,0.75436,0.88279,0.88021,"совпадение с интересами: content video, video streaming, media, content, video, streaming"
+6,1,97,Материал 97: media,media,0.74046,0.64277,0.74343,0.78047,0.96645,"совпадение с интересами: video streaming, streaming music, media, music, video, streaming"
+7,1,159,Материал 159: media,media,0.73435,0.62831,0.72479,0.78215,1.0,"совпадение с интересами: music video, video streaming, media, music, streaming, video"
+8,1,7,Материал 7: media,media,0.72148,0.54727,0.78347,0.87029,0.84839,"совпадение с интересами: music cinema, streaming music, media, cinema, music, streaming"
+9,1,72,Материал 72: media,media,0.70548,0.51509,0.70918,0.92696,0.87557,"совпадение с интересами: video cinema, streaming video, media, cinema, video, streaming"
+10,1,45,Материал 45: media,media,0.69716,0.34614,0.99573,1.0,0.55648,"совпадение с интересами: content streaming, music content, media, content, music, streaming"

@@ -1,0 +1,10 @@
+DEFAULT_N_COMPONENTS = 8
+DEFAULT_COLLAB_WEIGHT = 0.6
+DEFAULT_CONTENT_WEIGHT = 0.4
+DEFAULT_RANDOM_STATE = 42
+DEFAULT_TOP_K = 5
+
+RATINGS_PATH = "data/ratings.csv"
+ITEMS_PATH = "data/items.csv"
+MODEL_DIR = "models"
+MODEL_PATH = "models/hybrid_model.pkl"
